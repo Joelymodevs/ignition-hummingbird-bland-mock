@@ -1,0 +1,13 @@
+{
+	"name": "ignition-hummingbird-bland-mock",
+	"version": "1.0.0",
+	"private": true,
+	"description": "Mock order lookup endpoint for testing the Bland AI voice agent",
+	"license": "ISC",
+	"scripts": {
+		"dev": "netlify dev"
+	},
+	"devDependencies": {
+		"@netlify/functions": "^6.0.0"
+	}
+}
