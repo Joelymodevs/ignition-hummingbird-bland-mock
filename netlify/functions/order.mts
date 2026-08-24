@@ -14,6 +14,7 @@ const EXAMPLE_ORDER = {
 	tracking_number: "1Z999AA10123456784",
 	carrier: "DPD",
 	tracking_url: "https://track.dpd.co.uk/parcels/1Z999AA10123456784",
+	email: "joel.morton@ignitiongroup.uk"
 };
 
 export default async (_request: Request, context: Context) => {
